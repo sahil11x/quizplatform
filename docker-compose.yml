@@ -1,0 +1,26 @@
+services:
+  app:
+    # Builds the image locally from the Dockerfile in this repository.
+    # Once you publish an image to your container registry, switch to:
+    #   image: ghcr.io/<your-github-username>/quiznova:latest
+    build: .
+    restart: unless-stopped
+
+    ports:
+      - "3000:3000"
+
+    environment:
+      DATA_DIR: /data
+      ADMIN_USERNAME: ${ADMIN_USERNAME:-admin}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?set ADMIN_PASSWORD}
+      JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET}
+      UNSPLASH_ACCESS_KEY: ${UNSPLASH_ACCESS_KEY:-}
+      GIPHY_API_KEY: ${GIPHY_API_KEY:-}
+
+    volumes:
+      - quizz_data:/data
+      - quizz_avatars:/data/avatars
+
+volumes:
+  quizz_data:
+  quizz_avatars:

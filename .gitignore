@@ -1,0 +1,42 @@
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Runtime database files
+*.db
+*.db-shm
+*.db-wal
+data/
+
+# User-uploaded avatars
+avatars/
+
+# Local AI / development tools
+.claude
+AGENTS.md
+CLAUDE.md
+
+# Documentation (excluded from Git)
+docs
+
+# Operating system files
+.DS_Store
+client/.DS_Store
+server/.DS_Store
+
+# Generated TypeScript and Vite files
+*.tsbuildinfo
+client/vite.config.js
+client/vite.config.d.ts
+
+# Logs and local runtime artifacts
+*.log
+Thumbs.db

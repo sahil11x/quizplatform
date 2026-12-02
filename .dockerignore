@@ -1,0 +1,29 @@
+.git
+node_modules
+client/node_modules
+server/node_modules
+client/dist
+server/dist
+
+# Runtime data and secrets — never bake into the image
+data
+avatars
+.env
+.env.*
+*.db
+*.db-wal
+*.db-shm
+
+# Local runtime and generated artifacts
+*.log
+*.tsbuildinfo
+client/vite.config.js
+client/vite.config.d.ts
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+
+# Docs and CI (not needed inside the image)
+*.md
+.github

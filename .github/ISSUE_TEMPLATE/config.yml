@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or Support Request
+    url: https://github.com/sahilbansod/quiznova/discussions
+    about: Please ask questions and get support in our discussions
+  - name: Security Vulnerability
+    url: https://github.com/sahilbansod/quiznova/security/advisories/new
+    about: Please report security vulnerabilities responsibly
